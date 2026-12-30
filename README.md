@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.11](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.11.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.11.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.11.1.apk)
 
-(70 MB, Android phones and tablets)
+(77 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,16 +24,20 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.11
+## What's new in 0.11.1
+
+- **The haunted club is called Boo-Teez now.** It plays hard, pounding club music, and it has its own jukebox with eight songs.
+- **Absinthia**, a glowing green ghost, is the new bartender. The three dancers are still there.
+- **Nicer looks** for some followers.
+
+## New in 0.11
 
 - **A big golden castle, haunted from top to bottom.** It belongs to one of the heroes out there. Play together with them, then tap **Menu**, **Visit**.
-- **Club Boo-gie**, a haunted club in the castle's hallway: a pumpkin DJ, a dance floor (yes, you can dance), a bar with drinks that do silly things to you for a minute, and three ghost ladies with a lot to say.
-- **More looks** for some heroes and followers.
+- **A haunted club** in the castle's hallway: a dance floor (yes, you can dance), a bar with drinks that do silly things to you for a minute, and three ghost ladies with a lot to say.
 - **A new icon**: a neon ghost.
-- **Prettier gold, water and sparkles** on more kinds of phones.
 
 This is a test version: things will change, and there may be bugs.
 
 ---
 
-Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0, Aureolus_Omicron, SterlingRay, omfgdude, glitchart, cynicmusic, TAD, Joth, Wanwaka and congusbongus, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
+Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0, Aureolus_Omicron, SterlingRay, omfgdude, glitchart, cynicmusic, TAD, Joth, Wanwaka, congusbongus, Tricks & Traps, Of Far Different Nature and Spring Spring, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
