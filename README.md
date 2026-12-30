@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.11.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.11.1.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.12](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.12.apk)
 
-(77 MB, Android phones and tablets)
+(79 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,17 +24,17 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.11.1
+## What's new in 0.12
 
-- **The haunted club is called Boo-Teez now.** It plays hard, pounding club music, and it has its own jukebox with eight songs.
-- **Absinthia**, a glowing green ghost, is the new bartender. The three dancers are still there.
-- **Nicer looks** for some followers.
+- **Mounts!** Tap **Ride** and off you go, a lot faster than on foot. Everybody starts with a horse, in six colors: **Menu**, **Mounts**.
+- **Your follower rides too**, right next to you. Pick what they ride in the same menu.
+- **There are others out there.** Some are rare. Have fun finding them.
+- Tap an enemy or the sword and you hop right off to fight.
 
 ## New in 0.11
 
 - **A big golden castle, haunted from top to bottom.** It belongs to one of the heroes out there. Play together with them, then tap **Menu**, **Visit**.
-- **A haunted club** in the castle's hallway: a dance floor (yes, you can dance), a bar with drinks that do silly things to you for a minute, and three ghost ladies with a lot to say.
-- **A new icon**: a neon ghost.
+- **Boo-Teez, a haunted club** in the castle's hallway: a dance floor (yes, you can dance), a jukebox, a bar with drinks that do silly things to you for a minute, and three ghost ladies with a lot to say.
 
 This is a test version: things will change, and there may be bugs.
 
