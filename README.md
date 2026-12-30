@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.14](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.14.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.15](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.15.apk)
 
-(82 MB, Android phones and tablets)
+(84 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,14 +24,15 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.14
+## What's new in 0.15
 
-- **A new class: the Archer!** Hoods, long coats, leaf mail, bows and quivers. Go to the class stones in Sanctuary to become one.
-- **Trick arrows**: one burns, one freezes, one goes pop and poisons everybody close by. The further an arrow flies, the harder it hits.
-- **A hawk of your own.** It circles over you, dives at whatever you shoot, and sits on your head when you stand still.
-- **Arrow Rain**: all of them, straight up. What goes up...
-- **Your follower can be an Archer too.**
-- A pile of new things to find and to buy.
+- **The special homes got cozier**: every living room has new things in it. In a game with somebody who has one? Open **Menu** and tap **Visit**.
+- **Hawks sit on top of your head now**, whatever kind of head you've got.
+- More to find out there.
+
+## New in 0.14
+
+- **The Archer**: trick arrows, a hawk of your own, and Arrow Rain. Go to the class stones in Sanctuary to become one. Your follower can be one, too.
 
 ## New in 0.13
 
