@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.8](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.8.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.9](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.9.apk)
 
-(39 MB, Android phones and tablets)
+(61 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,17 +24,17 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.8
+## What's new in 0.9
 
-- **Quests!** SkellyBonez, a retired skeleton, sits in Sanctuary with his big brown jug. He's nice now, and a bit embarrassed about the others.
-- **Music and sounds.** Turn them up, down or off under **Menu > Sound**.
-- **Chat**: type to your friends. Your follower answers too, in their own way.
-- **Followers wear gear**: hand them your old things. Every hero has a follower of their own now.
-- **Smoother fights**: less work for your phone, and the game now does its best to stay at 60 by itself.
-- **Looks are a surprise again**: the menu only shows what you've found.
+- **Special homes**: four places up in the sky, each with its own rooms, garden and music, for a few heroes who helped make the game. In a game with one of them? Open **Menu** and tap **Visit**.
+- **Fishing** at three of them: 24 fish, from tiny to legendary, a **Fish Book** to fill, and gold for the extras.
+- **An arcade** with two games that really work: **Boo Invaders** and **Ghost Hop**. They remember your best score.
+- **Training dummies**: hit them as hard as you like and see how much you do a second.
+- **Followers keep their distance**: they don't stand inside you any more.
+- **Softer footsteps.**
 
 This is a test version: things will change, and there may be bugs.
 
 ---
 
-Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0 and Aureolus_Omicron, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
+Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0, Aureolus_Omicron, SterlingRay, omfgdude, glitchart, cynicmusic and TAD, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
