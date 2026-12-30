@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.9](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.9.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.10](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.10.apk)
 
-(61 MB, Android phones and tablets)
+(62 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,14 +24,15 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.9
+## What's new in 0.10
 
-- **Special homes**: four places up in the sky, each with its own rooms, garden and music, for a few heroes who helped make the game. In a game with one of them? Open **Menu** and tap **Visit**.
-- **Fishing** at three of them: 24 fish, from tiny to legendary, a **Fish Book** to fill, and gold for the extras.
-- **An arcade** with two games that really work: **Boo Invaders** and **Ghost Hop**. They remember your best score.
-- **Training dummies**: hit them as hard as you like and see how much you do a second.
-- **Followers keep their distance**: they don't stand inside you any more.
-- **Softer footsteps.**
+- **A new class: the Rogue.** Two daggers, poison, smoke, and more loot than anybody. Swap at the **class stones** in the middle of Sanctuary, as often as you like: each class keeps its own level, gear and build.
+- **Your follower can be a Rogue too.** You pick, at the same stones.
+- **Stat points**: 3 for every level, to put into Strength, Vitality, Toughness, Speed, Luck or Focus. Already have a hero? All their points are waiting. In town you can start over for free.
+- **New gear for Rogues**: daggers, hoods, masks and leathers, from rusty to legendary.
+- **Look around while you fish**: drag to turn, pinch to zoom.
+- **Tougher warriors**, now that you've got points to spend.
+- **Followers sit properly** when you sit down.
 
 This is a test version: things will change, and there may be bugs.
 
