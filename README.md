@@ -2,7 +2,7 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.15](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.15.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.15.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.15.1.apk)
 
 (84 MB, Android phones and tablets)
 
@@ -29,6 +29,7 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 - **The special homes got cozier**: every living room has new things in it. In a game with somebody who has one? Open **Menu** and tap **Visit**.
 - **Hawks sit on top of your head now**, whatever kind of head you've got.
 - More to find out there.
+- 0.15.1: long lists slide under your finger from anywhere, buttons too, and sliding never picks something by accident.
 
 ## New in 0.14
 
