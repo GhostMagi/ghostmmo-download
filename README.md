@@ -2,9 +2,9 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.13](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.13.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.14](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.14.apk)
 
-(80 MB, Android phones and tablets)
+(82 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,18 +24,18 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.13
+## What's new in 0.14
 
-- **A new class: the Mage!** Hoods, long robes, staffs and books. Go to the class stones in Sanctuary to become one.
-- **Black magic and White magic in one.** One button flips between them, any time, even in the middle of a fight. Black burns, freezes, zaps, and ends with something spooky. White heals and protects you and your friends.
-- **Your follower can be a Mage too**: pick Black (blasts from behind you) or White (keeps you alive).
-- **Ten new spells**, with their own sounds, and a pile of new things to find and to buy.
-- Everybody stands up straighter.
+- **A new class: the Archer!** Hoods, long coats, leaf mail, bows and quivers. Go to the class stones in Sanctuary to become one.
+- **Trick arrows**: one burns, one freezes, one goes pop and poisons everybody close by. The further an arrow flies, the harder it hits.
+- **A hawk of your own.** It circles over you, dives at whatever you shoot, and sits on your head when you stand still.
+- **Arrow Rain**: all of them, straight up. What goes up...
+- **Your follower can be an Archer too.**
+- A pile of new things to find and to buy.
 
-## New in 0.12
+## New in 0.13
 
-- **Mounts!** Tap **Ride** and off you go, a lot faster than on foot. Everybody starts with a horse, in six colors: **Menu**, **Mounts**. Your follower rides along.
-- **There are others out there.** Some are rare. Have fun finding them.
+- **The Mage**: Black magic and White magic in one, with one button to flip between them. Ten spells. Your follower can be one, too.
 
 This is a test version: things will change, and there may be bugs.
 
