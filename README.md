@@ -1,10 +1,10 @@
 # 👻 GhostMMO
 
-A small 3D fantasy RPG for Android. Make a hero, find a follower, fight skeletons in the meadow for loot, and dress up, alone or with up to 4 friends on the same WiFi.
+A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.7](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.7.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.8](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.8.apk)
 
-(33 MB, Android phones and tablets)
+(39 MB, Android phones and tablets)
 
 ![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
 
@@ -24,19 +24,17 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.7
+## What's new in 0.8
 
-- **Loot, gold, and levels 1 to 10.** Everybody gets their own, so there's nothing to fight over. Watch for golden monsters!
-- **A bag, gear to wear, and a shop** in Sanctuary.
-- **Looks** that go over your gear, from common to **legendary**.
-- **A follower**: touch the big crystal in Sanctuary, make somebody, and pick a personality. They fight beside you.
-- **Four more Knight skills** as you level.
-- **At home**: a chest for your things, and a bed that gets you more XP for a while.
-- **Menu > Style**: seven kinds of letters and seven color schemes.
-- **Folding phones**: it fits big, small and square screens, and you can fold or unfold while playing.
+- **Quests!** SkellyBonez, a retired skeleton, sits in Sanctuary with his big brown jug. He's nice now, and a bit embarrassed about the others.
+- **Music and sounds.** Turn them up, down or off under **Menu > Sound**.
+- **Chat**: type to your friends. Your follower answers too, in their own way.
+- **Followers wear gear**: hand them your old things. Every hero has a follower of their own now.
+- **Smoother fights**: less work for your phone, and the game now does its best to stay at 60 by itself.
+- **Looks are a surprise again**: the menu only shows what you've found.
 
 This is a test version: things will change, and there may be bugs.
 
 ---
 
-Art by Kay Lousberg (KayKit) and Quaternius (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
+Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0 and Aureolus_Omicron, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
