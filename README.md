@@ -2,7 +2,7 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons and sea monsters for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.16](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.16.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.16.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.16.1.apk)
 
 (89 MB, Android phones and tablets)
 
@@ -24,7 +24,7 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.16
+## What's new in 0.16 and 0.16.1
 
 - **A whole new land: Saltbone Shore.** Follow the road through the meadow to its far end. Cliffs, tide pools, and a huge broken ship you can walk into.
 - **New monsters**: crabs, jellyfish, a pirate crew and their captain. And something very big that wanders the beach. Bring friends.
@@ -32,6 +32,7 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 - **Levels up to 15**, and a new skill for every class at level 12.
 - **Lots of new gear and looks**, and new quests from SkellyBonez.
 - There's treasure. Nobody's saying where.
+- 0.16.1: a few darker, spookier looks.
 
 ## New in 0.15
 
