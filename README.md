@@ -2,11 +2,11 @@
 
 A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons and sea monsters for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.17](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.17.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.17.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.17.1.apk)
 
-(91 MB, Android phones and tablets)
+(89 MB, Android phones and tablets)
 
-![Four heroes in front of the town gate: a knight, a mage with purple hair, a rogue in a red hood and an archer](picture.jpg)
+![A hero in a pirate hat facing a giant old crab with a house on its back, on a beach with a broken ship and a lighthouse](picture.jpg)
 
 ## How to install it
 
@@ -24,11 +24,10 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.17
+## What's new in 0.17.1
 
-- **Everybody looks different**: taller bodies, detailed clothes and armor, and new hair, beards, hoods and faces to match. Your heroes, your gear and your followers all come along.
-- **More eyes to pick** in the hero maker, under **Face**: small ones, narrow ones, glowing ones, or none at all.
-- Hoods show your face now.
+- **The round heroes are back.** 0.17 tried out taller ones, and the first ones were better. If you played 0.17, just update: your heroes, levels, gear and followers all stay.
+- Big helpers give you more room when you run.
 
 ## New in 0.16
 
