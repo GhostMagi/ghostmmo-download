@@ -1,12 +1,12 @@
 # 👻 GhostMMO
 
-A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons for loot, and dress up, alone or with up to 4 friends on the same WiFi.
+A small 3D fantasy RPG for Android. Make a hero, find a follower, take on quests, fight skeletons and sea monsters for loot, and dress up, alone or with up to 4 friends on the same WiFi.
 
-## [⬇️ DOWNLOAD GhostMMO 0.15.1](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.15.1.apk)
+## [⬇️ DOWNLOAD GhostMMO 0.16](https://github.com/GhostMagi/ghostmmo-download/raw/main/ghostmmo-0.16.apk)
 
-(84 MB, Android phones and tablets)
+(89 MB, Android phones and tablets)
 
-![A hero with pink pigtails and a follower fighting a golden skeleton in a meadow, a legendary sword lying in the grass](picture.jpg)
+![A hero in a pirate hat facing a giant old crab with a house on its back, on a beach with a broken ship and a lighthouse](picture.jpg)
 
 ## How to install it
 
@@ -24,12 +24,19 @@ If Google Play Protect asks, it's because the game isn't from the Play Store. Ta
 3. One person taps **Play**. That's the one everybody joins.
 4. The others tap **Join a friend** and pick the game. Don't see it? Type the number that's on the first person's screen, under **Menu**.
 
-## What's new in 0.15
+## What's new in 0.16
+
+- **A whole new land: Saltbone Shore.** Follow the road through the meadow to its far end. Cliffs, tide pools, and a huge broken ship you can walk into.
+- **New monsters**: crabs, jellyfish, a pirate crew and their captain. And something very big that wanders the beach. Bring friends.
+- **When a ring lights up on the ground, step out of it.**
+- **Levels up to 15**, and a new skill for every class at level 12.
+- **Lots of new gear and looks**, and new quests from SkellyBonez.
+- There's treasure. Nobody's saying where.
+
+## New in 0.15
 
 - **The special homes got cozier**: every living room has new things in it. In a game with somebody who has one? Open **Menu** and tap **Visit**.
-- **Hawks sit on top of your head now**, whatever kind of head you've got.
-- More to find out there.
-- 0.15.1: long lists slide under your finger from anywhere, buttons too, and sliding never picks something by accident.
+- Hawks sit on top of your head now, and long lists slide under your finger from anywhere.
 
 ## New in 0.14
 
@@ -43,4 +50,4 @@ This is a test version: things will change, and there may be bugs.
 
 ---
 
-Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0, Aureolus_Omicron, SterlingRay, omfgdude, glitchart, cynicmusic, TAD, Joth, Wanwaka, congusbongus, Tricks & Traps, Of Far Different Nature and Spring Spring, sounds by Kenney, rubberduck, artisticdude, StarNinjas and TinyWorlds (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
+Art by Kay Lousberg (KayKit) and Quaternius (CC0). Music by RandomMind, HoliznaCC0, Aureolus_Omicron, SterlingRay, omfgdude, glitchart, cynicmusic, TAD, Joth, Wanwaka, congusbongus, Tricks & Traps, Of Far Different Nature, Spring Spring and NBJDLukasAbsolute, sounds by Kenney, rubberduck, artisticdude, StarNinjas, TinyWorlds, Peludo and jasinski (CC0). Letters (all SIL OFL): Sedgwick Ave Display, Rubik, Almendra, Convergence, Pirata One, Alegreya Sans, Creepster, Grenze, Orbitron, Oxanium, Jersey, Cinzel Decorative and Marcellus, by their makers. Made with Godot Engine.
